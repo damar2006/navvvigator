@@ -1,0 +1,89 @@
+﻿[
+  {
+    "id": "current_location",
+    "type": "location",
+    "floorId": 1,
+    "name": { "ru": "Текущее местоположение (Точка A)", "en": "Current Location (Point A)" },
+    "coordinates": { "x": 200, "y": 720 },
+    "nodeId": "n17",
+    "tags": ["start", "panel-default", "default-start"]
+  },
+  {
+    "id": "entrance_main",
+    "type": "exit",
+    "floorId": 1,
+    "name": { "ru": "Главный вход", "en": "Main entrance" },
+    "coordinates": { "x": 120, "y": 720 },
+    "nodeId": "n1",
+    "tags": ["start"]
+  },
+  {
+    "id": "hall_a",
+    "type": "hall",
+    "floorId": 1,
+    "name": { "ru": "Холл А", "en": "Hall A" },
+    "coordinates": { "x": 280, "y": 620 },
+    "nodeId": "n2",
+    "tags": ["start", "mobile-default"]
+  },
+  {
+    "id": "elevator_a",
+    "type": "elevator",
+    "floorId": 1,
+    "name": { "ru": "Лифт А", "en": "Elevator A" },
+    "coordinates": { "x": 520, "y": 520 },
+    "nodeId": "n3",
+    "tags": ["transfer"]
+  },
+  {
+    "id": "stairs_a",
+    "type": "stairs",
+    "floorId": 1,
+    "name": { "ru": "Лестница А", "en": "Stair A" },
+    "coordinates": { "x": 700, "y": 520 },
+    "nodeId": "n4",
+    "tags": ["transfer"]
+  },
+  {
+    "id": "wc_1",
+    "type": "wc",
+    "floorId": 1,
+    "name": { "ru": "Санузел (1)", "en": "Restroom (1)" },
+    "coordinates": { "x": 480, "y": 680 },
+    "nodeId": "n5"
+  },
+  {
+    "id": "stairs_a_lvl2",
+    "type": "stairs",
+    "floorId": 2,
+    "name": { "ru": "Лестница А (2)", "en": "Stair A (2)" },
+    "coordinates": { "x": 700, "y": 420 },
+    "nodeId": "n10",
+    "tags": ["transfer"]
+  },
+  {
+    "id": "elevator_a_lvl2",
+    "type": "elevator",
+    "floorId": 2,
+    "name": { "ru": "Лифт А (2)", "en": "Elevator A (2)" },
+    "coordinates": { "x": 520, "y": 420 },
+    "nodeId": "n9",
+    "tags": ["transfer"]
+  },
+  {
+    "id": "wc_2",
+    "type": "wc",
+    "floorId": 2,
+    "name": { "ru": "Санузел (2)", "en": "Restroom (2)" },
+    "coordinates": { "x": 460, "y": 500 },
+    "nodeId": "n11"
+  },
+  {
+    "id": "room_205",
+    "type": "room",
+    "floorId": 2,
+    "name": { "ru": "Аудитория 205", "en": "Auditorium 205" },
+    "coordinates": { "x": 840, "y": 480 },
+    "nodeId": "n12"
+  }
+]

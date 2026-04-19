@@ -1,0 +1,9 @@
+
+> navigation-server@1.0.0 start
+> node server.js
+
+✅ Подключение к SQLite базе данных установлено
+📁 База данных: C:\Users\zagid\OneDrive\Desktop\test9992\database.db
+🚀 Сервер запущен на http://localhost:3000
+📊 API доступен по адресу http://localhost:3000/api
+💾 Используется SQLite база данных

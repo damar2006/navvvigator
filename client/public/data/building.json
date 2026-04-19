@@ -1,0 +1,9 @@
+﻿{
+  "id": 1,
+  "name": { "ru": "Главный корпус", "en": "Main Building" },
+  "floorOrder": [1, 2],
+  "floorNames": {
+    "1": { "ru": "Первый этаж", "en": "First Floor" },
+    "2": { "ru": "Второй этаж", "en": "Second Floor" }
+  }
+}

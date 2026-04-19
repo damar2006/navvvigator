@@ -1,0 +1,23 @@
+﻿{
+  "appName": "Навигация 'Профессионалы'",
+  "languages": ["ru", "en"],
+  "defaultLanguage": "ru",
+  "availableDeviceModes": [
+    {
+      "id": "panel",
+      "label": { "ru": "Инфо-панель", "en": "Info kiosk" },
+      "description": {
+        "ru": "Ручной выбор стартовой точки с крупными кнопками",
+        "en": "Manual start selection with large touch-friendly controls"
+      }
+    },
+    {
+      "id": "mobile",
+      "label": { "ru": "Мобильный", "en": "Mobile" },
+      "description": {
+        "ru": "Заглушка для геолокации, пока доступен ручной выбор",
+        "en": "Geolocation placeholder, manual pick for now"
+      }
+    }
+  ]
+}

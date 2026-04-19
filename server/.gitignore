@@ -1,0 +1,10 @@
+database.db
+database.db-journal
+.env
+node_modules/
+
+
+
+
+
+
